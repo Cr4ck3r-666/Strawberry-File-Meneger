@@ -44,10 +44,3 @@ color_settings - change color theme
 filesystem - generating simply file system for learning
 exit - exit of file meneger
 
-### Tests
-For making simple file system go to Tests directory
-and type:
-
-```bash
-./filesystem.o
-```
