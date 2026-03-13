@@ -7,6 +7,7 @@ It's simple terminal file meneger for Linux base systems writen in C++ (and some
 * Dark blue
 * Violet
 * Blue  
+  
 My main priority is basic user friendly terminal intarface. Someone people has problem with learning Linux terminal and my proposition
 for it is give sipmlifyied commands of Linux command's like del (rm -rf on Linux) or list (ls on Linux) + some dedicated commands like
 fsize ,img or mkd. In creation process of command name's I was inspired by Basic programing languige who has similar commands.
