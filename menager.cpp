@@ -237,14 +237,14 @@ int main()
         else if(command == "strawberry")
         {
             string line;
-            ifstream myfile ("logo.txt");
-            if (myfile.is_open())
+            ifstream file ("logo.txt");
+            if (file.is_open())
             {
-                while ( getline (myfile,line) )
+                while ( getline (file,line) )
                 {
                 cout << line << '\n';
                 }
-                myfile.close();
+                file.close();
             }
 
             cout<<" "<<endl;
@@ -263,6 +263,7 @@ int main()
             cout<<"permrm - removepermadd permivions"<<endl;
             cout<<"list - listing of all file's and folder's in current directory"<<endl;
             cout<<"tree - tree of filders and files"<<endl;
+            cout<<"rename - rename file or folder"<<endl;
             cout<<"img - printing selected image"<<endl;
             cout<<"color_settings - change color theme"<<endl;
             cout<<"exit - exit of file meneger"<<endl;
@@ -514,6 +515,19 @@ int main()
                     break;
                 }
             }
+        }
+
+        else if(command == "rename")
+        {
+            string source;
+            string name;
+
+            cout<<"Enter source file or directory:"<<endl;
+            cin>>source;
+            cout<<"Enter new name:"<<endl;
+            cin>>name;
+
+            fs::rename(source,name);
         }
 
         else if(command == "exit")
