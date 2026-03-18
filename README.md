@@ -47,7 +47,7 @@ list - listing of all file's and folder's in current directory
 tree - tree of filders and files  
 img - printing selected image  
 rename - rename file or folder  
-editor - run text editor
+editor - run text editor  
 color_settings - change color theme  
 filesystem - generating simply file system for learning  
 exit - exit of file menager  
