@@ -264,6 +264,7 @@ int main()
             cout<<"list - listing of all file's and folder's in current directory"<<endl;
             cout<<"tree - tree of filders and files"<<endl;
             cout<<"rename - rename file or folder"<<endl;
+            cout<<"editor - run text editor"<<endl;
             cout<<"img - printing selected image"<<endl;
             cout<<"color_settings - change color theme"<<endl;
             cout<<"exit - exit of file meneger"<<endl;
@@ -530,6 +531,62 @@ int main()
             fs::rename(source,name);
         }
 
+        else if(command == "editor")
+        {
+            cout<<" "<<endl;
+            cout<<" Set up text editor:"<<endl;
+            cout<<" 1. Nano"<<endl;
+            cout<<" 2. Neo Vim"<<endl;
+            cout<<" 3. Helix"<<endl;
+            cout<<" 4. Exit"<<endl;
+            cout<<"=================="<<endl;
+            int i;
+            cin>>i;
+            switch (i)
+            {
+                case 1:
+                {
+                    if(fs::exists("/bin/nano"))
+                    {
+                        system("nano");
+                    }
+                    else
+                    {
+                        cout<<"This editor is not installed"<<endl;
+                    }
+                    break;
+                }
+                case 2:
+                {
+                    if(fs::exists("/bin/nvim"))
+                    {
+                        system("nvim");
+                    }
+                    else
+                    {
+                        cout<<"This editor is not installed"<<endl;
+                    }
+                    break;
+                }
+
+                case 3:
+                {
+                    system("flatpak run com.helix_editor.Helix");
+                    break;
+                }
+
+                case 4:
+                {
+                    return 0;
+                }
+
+                default:
+                {
+                    cout<<"Bad option"<<endl;
+                }
+            }
+        }
+        
         else if(command == "exit")
         {
             return 0;
